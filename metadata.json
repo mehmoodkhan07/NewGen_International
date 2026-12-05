@@ -1,0 +1,6 @@
+{
+  "name": "NewGen International — Pharmaceuticals",
+  "description": "Official digital presence for NewGen International (NewGen Pharmaceuticals), Gulshan-e-Iqbal, Karachi. Precision therapeutics, nutraceuticals, and institutional healthcare supply.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
