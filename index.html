@@ -3,15 +3,112 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>NewGen International — Pharmaceuticals | Karachi</title>
-    <meta name="description" content="NewGen International (NewGen Pharmaceuticals) — Precision pharmaceutical formulations, nutraceuticals, and institutional healthcare distribution from Gulshan-e-Iqbal, Karachi." />
-    <meta property="og:title" content="NewGen International — Pharmaceuticals" />
-    <meta property="og:description" content="Precision pharmaceutical formulations, nutraceuticals, and institutional healthcare distribution in Karachi, Pakistan." />
+    <meta name="theme-color" content="#002D62" />
+    <meta name="robots" content="index, follow" />
+
+    <!-- Primary Browser Tab & Apple Touch Favicon (Official NewGen Logo) -->
+    <link rel="icon" type="image/png" sizes="any" href="/favicon.png" />
+    <link rel="shortcut icon" type="image/png" href="/favicon.png" />
+    <link rel="apple-touch-icon" href="/favicon.png" />
+
+    <!-- Primary SEO Meta Tags -->
+    <title>NewGen International — NewGen Pharmaceuticals | Karachi</title>
+    <meta
+      name="description"
+      content="NewGen International (NewGen Pharmaceuticals) supplies clinical therapeutics, nutraceuticals, and institutional hospital stock from Gulshan-e-Iqbal, Karachi."
+    />
+
+    <!-- OpenGraph Social Share Tags -->
     <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="NewGen International — NewGen Pharmaceuticals" />
+    <meta property="og:locale" content="en_PK" />
+    <meta property="og:title" content="NewGen International — NewGen Pharmaceuticals | Karachi" />
+    <meta
+      property="og:description"
+      content="NewGen International (NewGen Pharmaceuticals) supplies clinical therapeutics, nutraceuticals, and institutional hospital stock from Gulshan-e-Iqbal, Karachi."
+    />
+    <meta property="og:image" content="/og-image.jpg" />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="900" />
+    <meta
+      property="og:image:alt"
+      content="NewGen Pharmaceuticals clinical capsule formulations and blister packaging"
+    />
+    <meta property="og:image" content="/og-facility.jpg" />
+    <meta
+      property="og:image:alt"
+      content="NewGen International Gulshan-e-Iqbal climate-monitored distribution facility"
+    />
+
+    <!-- Twitter / X Social Card -->
     <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="NewGen International — NewGen Pharmaceuticals | Karachi" />
+    <meta
+      name="twitter:description"
+      content="Clinical therapeutics, nutraceuticals, and institutional hospital supply from Gulshan-e-Iqbal, Karachi."
+    />
+    <meta name="twitter:image" content="/og-image.jpg" />
+    <meta
+      name="twitter:image:alt"
+      content="NewGen Pharmaceuticals clinical capsule formulations and blister packaging"
+    />
+
+    <!-- Dynamic Canonical & OpenGraph URL Resolution -->
+    <script>
+      (function () {
+        try {
+          var pageUrl = window.location.origin + window.location.pathname;
+          var canonical = document.createElement('link');
+          canonical.rel = 'canonical';
+          canonical.href = pageUrl;
+          document.head.appendChild(canonical);
+
+          var ogUrl = document.createElement('meta');
+          ogUrl.setAttribute('property', 'og:url');
+          ogUrl.content = pageUrl;
+          document.head.appendChild(ogUrl);
+        } catch (e) {}
+      })();
+    </script>
+
+    <!-- Schema.org Structured Data (JSON-LD) -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "MedicalBusiness",
+        "name": "NewGen International",
+        "alternateName": "NewGen Pharmaceuticals",
+        "description": "Precision pharmaceutical formulations, preventive nutraceuticals, and institutional healthcare distribution from Block 3 Gulshan-e-Iqbal, Karachi.",
+        "logo": "/favicon.png",
+        "image": ["/og-image.jpg", "/og-facility.jpg"],
+        "telephone": "+92-321-8288172",
+        "openingHours": "Mo-Sa 10:00-19:00",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "A-559, Block 3 Gulshan-e-Iqbal",
+          "addressLocality": "Karachi",
+          "postalCode": "75300",
+          "addressCountry": "PK"
+        },
+        "aggregateRating": {
+          "@type": "AggregateRating",
+          "ratingValue": "5.0",
+          "bestRating": "5",
+          "ratingCount": "4"
+        }
+      }
+    </script>
+
+    <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Initial Theme Hydration -->
     <script>
       (function () {
         try {
@@ -31,4 +128,3 @@
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>
-
